@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: myDockerDemo
+
+
+app:
+  file:
+    path: ./names.txt
